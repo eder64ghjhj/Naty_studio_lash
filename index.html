@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Lash | Extensão de Cílios &amp; Design</title>
+  <meta name="description" content="Extensão de cílios personalizada, com conforto, retenção e acabamento impecável. Agende seu horário pelo WhatsApp." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#sobre">Pular para o conteúdo</a>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#sobre" class="logo">Studio <span>Lash</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#sobre">Sobre</a>
+        <a href="#trabalhos">Trabalhos</a>
+        <a href="#processo">Processo</a>
+        <a href="#valores">Valores</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="sobre">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="badge">Realce sua beleza natural</span>
+          <h1>Olhar marcante, leveza e <em>precisão</em> em cada fio.</h1>
+          <p>
+            Técnicas personalizadas de extensão de cílios pensadas para valorizar o formato do seu olhar, com conforto, retenção e acabamento impecável.
+          </p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary" data-whatsapp="Consulta de horários disponíveis">
+              Consultar horários no WhatsApp
+            </button>
+            <a href="#valores" class="btn btn-outline">Ver valores</a>
+          </div>
+          <ul class="hero-points">
+            <li>Atendimento com hora marcada</li>
+            <li>Design personalizado</li>
+            <li>Conforto e retenção</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-frame">
+            <img
+              src="hero.webp"
+              alt="Extensão de cílios profissional"
+              width="800"
+              height="1000"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="processo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Como funciona</span>
+          <h2>Da consulta à manutenção</h2>
+          <p>Um processo simples, do primeiro contato ao acompanhamento do resultado.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step reveal" style="--d: 0s">
+            <span class="step-num">01</span>
+            <h3>Agendamento</h3>
+            <p>Escolha o melhor dia e horário pelo WhatsApp.</p>
+          </article>
+          <article class="step reveal" style="--d: .1s">
+            <span class="step-num">02</span>
+            <h3>Mapeamento</h3>
+            <p>Analisamos o formato do seu olhar para indicar o design ideal.</p>
+          </article>
+          <article class="step reveal" style="--d: .2s">
+            <span class="step-num">03</span>
+            <h3>Aplicação</h3>
+            <p>Técnica precisa, com fios selecionados para conforto e acabamento.</p>
+          </article>
+          <article class="step reveal" style="--d: .3s">
+            <span class="step-num">04</span>
+            <h3>Manutenção</h3>
+            <p>Retoques periódicos para manter o volume e o alinhamento.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="trabalhos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Portfólio</span>
+          <h2>Principais trabalhos</h2>
+          <p>Toque em qualquer foto para ampliar e conferir os detalhes do resultado.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <button class="gallery-card" data-title="Volume Brasileiro" data-desc="Fios em formato Y que entregam preenchimento leve e excelente retenção.">
+            <img src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=600&q=80" alt="Volume Brasileiro" loading="lazy" />
+            <span class="gallery-overlay">
+              <h3>Volume Brasileiro</h3>
+              <small>Ver detalhes</small>
+            </span>
+          </button>
+
+          <button class="gallery-card" data-title="Brasileiro Marrom" data-desc="Efeito mais suave e quente, ideal para um visual delicado e harmonioso.">
+            <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80" alt="Brasileiro Marrom" loading="lazy" />
+            <span class="gallery-overlay">
+              <h3>Brasileiro Marrom</h3>
+              <small>Ver detalhes</small>
+            </span>
+          </button>
+
+          <button class="gallery-card" data-title="Volume Egípcio" data-desc="Leques tecnológicos que criam densidade sofisticada sem pesar nos fios naturais.">
+            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=80" alt="Volume Egípcio" loading="lazy" />
+            <span class="gallery-overlay">
+              <h3>Volume Egípcio</h3>
+              <small>Ver detalhes</small>
+            </span>
+          </button>
+
+          <button class="gallery-card" data-title="Volume Luxo" data-desc="Acabamento encorpado e elegante para um olhar bem definido.">
+            <img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=600&q=80" alt="Volume Luxo" loading="lazy" />
+            <span class="gallery-overlay">
+              <h3>Volume Luxo</h3>
+              <small>Ver detalhes</small>
+            </span>
+          </button>
+
+          <button class="gallery-card" data-title="Volume 6D" data-desc="Máximo preenchimento, maciez e destaque intenso para o olhar.">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80" alt="Volume 6D" loading="lazy" />
+            <span class="gallery-overlay">
+              <h3>Volume 6D</h3>
+              <small>Ver detalhes</small>
+            </span>
+          </button>
+
+          <button class="gallery-card" data-title="Mapping Personalizado" data-desc="Design planejado sob medida para valorizar o formato natural dos seus olhos.">
+            <img src="https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?auto=format&fit=crop&w=600&q=80" alt="Mapping Personalizado" loading="lazy" />
+            <span class="gallery-overlay">
+              <h3>Mapping Personalizado</h3>
+              <small>Ver detalhes</small>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="valores">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Investimento</span>
+          <h2>Tabela de valores</h2>
+          <p>Escolha a categoria e toque em um procedimento para consultar horários no WhatsApp.</p>
+        </div>
+
+        <div class="pricing-tabs reveal" role="tablist" aria-label="Categorias de serviço">
+          <button class="tab-btn" role="tab" aria-selected="true" data-category="aplicacao">Primeira aplicação</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="manutencao">Manutenção</button>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card" data-type="aplicacao">
+            <span class="popular-tag">Queridinho</span>
+            <div class="price-top">
+              <h3>Volume Brasileiro</h3>
+              <span class="tag">Aplicação</span>
+            </div>
+            <p class="price-desc">Fios em formato Y com preenchimento leve e ótima durabilidade.</p>
+            <div class="price-value">R$ 95<small>,00</small></div>
+            <button class="btn btn-primary" data-whatsapp="Volume Brasileiro - Aplicação (R$ 95,00)">Perguntar horário</button>
+          </article>
+
+          <article class="price-card" data-type="aplicacao">
+            <div class="price-top">
+              <h3>Brasileiro Marrom</h3>
+              <span class="tag">Aplicação</span>
+            </div>
+            <p class="price-desc">Leveza do Brasileiro em tom marrom para um visual suave e delicado.</p>
+            <div class="price-value">R$ 110<small>,00</small></div>
+            <button class="btn btn-card" data-whatsapp="Brasileiro Marrom - Aplicação (R$ 110,00)">Perguntar horário</button>
+          </article>
+
+          <article class="price-card" data-type="aplicacao">
+            <div class="price-top">
+              <h3>Volume Egípcio</h3>
+              <span class="tag">Aplicação</span>
+            </div>
+            <p class="price-desc">Leques tecnológicos com densidade equilibrada e alta definição.</p>
+            <div class="price-value">R$ 115<small>,00</small></div>
+            <button class="btn btn-card" data-whatsapp="Volume Egípcio - Aplicação (R$ 115,00)">Perguntar horário</button>
+          </article>
+
+          <article class="price-card" data-type="aplicacao">
+            <div class="price-top">
+              <h3>Volume Luxo</h3>
+              <span class="tag">Aplicação</span>
+            </div>
+            <p class="price-desc">Acabamento encorpado e elegante para destacar o olhar com leveza.</p>
+            <div class="price-value">R$ 135<small>,00</small></div>
+            <button class="btn btn-card" data-whatsapp="Volume Luxo - Aplicação (R$ 135,00)">Perguntar horário</button>
+          </article>
+
+          <article class="price-card" data-type="aplicacao">
+            <div class="price-top">
+              <h3>Volume 6D</h3>
+              <span class="tag">Aplicação</span>
+            </div>
+            <p class="price-desc">Volume intenso, macio e marcante para quem ama cílios cheios.</p>
+            <div class="price-value">R$ 140<small>,00</small></div>
+            <button class="btn btn-card" data-whatsapp="Volume 6D - Aplicação (R$ 140,00)">Perguntar horário</button>
+          </article>
+
+          <article class="price-card hidden" data-type="manutencao">
+            <span class="popular-tag">Queridinho</span>
+            <div class="price-top">
+              <h3>Manutenção Brasileiro</h3>
+              <span class="tag">Manutenção</span>
+            </div>
+            <p class="price-desc">Higienização completa e reposição dos fios do Volume Brasileiro.</p>
+            <div class="price-value">R$ 70<small>,00</small></div>
+            <button class="btn btn-primary" data-whatsapp="Manutenção Brasileiro (R$ 70,00)">Perguntar horário</button>
+          </article>
+
+          <article class="price-card hidden" data-type="manutencao">
+            <div class="price-top">
+              <h3>Manutenção Brasileiro Marrom</h3>
+              <span class="tag">Manutenção</span>
+            </div>
+            <p class="price-desc">Reposição dos fios marrons crescidos e alinhamento do design.</p>
+            <div class="price-value">R$ 85<small>,00</small></div>
+            <button class="btn btn-card" data-whatsapp="Manutenção Brasileiro Marrom (R$ 85,00)">Perguntar horário</button>
+          </article>
+
+          <article class="price-card hidden" data-type="manutencao">
+            <div class="price-top">
+              <h3>Manutenção Egípcio</h3>
+              <span class="tag">Manutenção</span>
+            </div>
+            <p class="price-desc">Renovação dos leques tecnológicos e preenchimento uniforme.</p>
+            <div class="price-value">R$ 95<small>,00</small></div>
+            <button class="btn btn-card" data-whatsapp="Manutenção Egípcio (R$ 95,00)">Perguntar horário</button>
+          </article>
+
+          <article class="price-card hidden" data-type="manutencao">
+            <div class="price-top">
+              <h3>Manutenção Volume Luxo</h3>
+              <span class="tag">Manutenção</span>
+            </div>
+            <p class="price-desc">Reposição e acabamento para manter o volume e o alinhamento.</p>
+            <div class="price-value">R$ 100<small>,00</small></div>
+            <button class="btn btn-card" data-whatsapp="Manutenção Volume Luxo (R$ 100,00)">Perguntar horário</button>
+          </article>
+
+          <article class="price-card hidden" data-type="manutencao">
+            <div class="price-top">
+              <h3>Manutenção Volume 6D</h3>
+              <span class="tag">Manutenção</span>
+            </div>
+            <p class="price-desc">Reposição dos fios 6D para manter a densidade e a maciez.</p>
+            <div class="price-value">R$ 110<small>,00</small></div>
+            <button class="btn btn-card" data-whatsapp="Manutenção Volume 6D (R$ 110,00)">Perguntar horário</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="contact-box reveal">
+          <h2>Pronta para agendar seu horário?</h2>
+          <p>Mande mensagem no WhatsApp para verificar disponibilidade de datas e horários, ou acompanhe os trabalhos no Instagram.</p>
+
+          <div class="social-actions">
+            <button class="btn btn-primary" data-whatsapp="Consulta de horários disponíveis">Chamar no WhatsApp</button>
+            <a href="https://www.instagram.com/nataly_studiolash/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ver no Instagram</a>
+          </div>
+
+          <div class="studio-info">
+            <span>Atendimento com hora marcada</span>
+            <span>Seg a Sáb • 09h às 19h</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Studio Lash Designer. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <button class="whatsapp-float" data-whatsapp="Consulta de horários disponíveis" aria-label="Conversar no WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.8c-2.06 0-4.08-.55-5.85-1.6l-.42-.25-3.96 1.02 1.06-3.86-.27-.44A10.76 10.76 0 0 1 5.2 16c0-5.96 4.84-10.8 10.8-10.8S26.8 10.04 26.8 16 21.96 26.8 16 26.8zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.52-.16-.73.16-.22.32-.84 1.06-1.03 1.28-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.61-1.61-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.5.14-.66.15-.15.32-.38.49-.57.16-.19.22-.32.32-.54.11-.22.05-.41-.03-.57-.08-.16-.73-1.76-1-2.41-.26-.63-.53-.55-.73-.56h-.62c-.22 0-.57.08-.87.41-.3.32-1.14 1.11-1.14 2.71s1.17 3.14 1.33 3.36c.16.22 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.92-.78 2.19-1.54.27-.76.27-1.41.19-1.54-.08-.13-.3-.21-.62-.37z"/>
+    </svg>
+  </button>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-content" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+      <button class="lb-close" id="lbClose" aria-label="Fechar">&times;</button>
+      <img id="lbImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <h3 id="lbTitle"></h3>
+        <p id="lbDesc"></p>
+        <div class="lightbox-actions">
+          <button class="lb-nav" id="lbPrev" aria-label="Foto anterior">&lsaquo;</button>
+          <button class="btn btn-primary" id="lbBook">Consultar horário</button>
+          <button class="lb-nav" id="lbNext" aria-label="Próxima foto">&rsaquo;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
